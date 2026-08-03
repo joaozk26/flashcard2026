@@ -1,24 +1,24 @@
 criaCartao(
-    'Programação',
-    'O que é Python?',
-    'O Python é uma linguagem de programação'
+    'Robótica',
+    'Para que serve um motor em um robô?',
+    'Serve para movimentar as partes do robô.'
 )
 
 criaCartao(
-    'Geografia',
-    'Qual a capital da França?',
-    'A capital da França é Paris'
+    'Robótica',
+    'O que é programação de robôs?',
+    'É criar instruções para que o robô saiba o que fazer.'
 )
 
 criaCartao(
-    'Programação',
-    'O que é uma função?',
-    'Uma função é um bloco de código que executa alguma tarefa'
+    'Robótica',
+    'Um robô pode aprender sozinho?',
+    'Alguns robôs podem aprender usando inteligência artificial.'
 )
 
 criaCartao(
-    'Lingua inglesa',
-    'Como se diz oi em Inglês?',
-    'Oi em ingles é HI (RAI)'
+    'Robótica',
+    'Qual peça dá energia ao robô?',
+    'A bateria ou fonte de energia.',
 )
 
